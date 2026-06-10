@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.h10 {
+    padding: 20px;
+    border: 5px dashed #00d9ff;
+    border-radius: 70px;
+    width: 800px;
+    height: 105px;
+    color: #00D2FF;
+    font-size: 50px;
+    background-color: #15132D;
+    text-align: center;
+    margin: 25px auto;
+
+}
+body{
+    background-color: #262151;
+}
+
+.mm{
+    width: 100%;
+    text-align: center;
+    border: 3px solid #00d9ff;
+    border-radius: 10px;
+    width: 500px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.rr{
+    width: 100px;
+    padding: 20px;
+}
+.dd{
+    color: white;
+}
+.container{
+    background-color: #454171;
+    border-left: 5px solid #00d9ff;
+    width: 500px;
+   margin: 0 auto;
+   margin-top: 30px;
+   border-radius: 10px;
+   
+text-align: center;
+padding: 10px;
+
+
+}
+.inp{
+    background-color: #69668C;
+    color: #AFC4CC;
+     width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+.lb{
+    color: white;
+    margin-left: 20px;
+}
+
+   .h2{
+    color: white;
+    margin-left: 20px;
+   }
+   .ww{
+    background-color: #353256;
+    width: 400px;
+    margin-left: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto;
+    border-top: 10px;
+   }
+   .label{
+    color: white;
+   }
+   .button{
+    background-color: #9D00FF;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    width: 400px;
+    padding: 10px
+
+}
+    .table{
+    border: 1px solid #28274A;
+     border-collapse: collapse;
+     margin: 0 auto;
+     margin-top: 20px;
+  border-radius: 20px;
+  width: 700px;
+  border-bottom: 30px;
+
+   }
+   .th1{
+    background-color: #3A1C71;
+    color: white;
+    border-top-left-radius: 20px
+   }
+   .th2{
+    background-color: #4A148C;
+    color: white;
+    border-top-right-radius: 20px
+   }
+   .td{
+    background-color: #29274E;
+    color: white;
+    border-bottom-left-radius: 20px
+   }
+   .yl{
+    background-color: #29274E;
+    color: #00FF88;
+    border-bottom-right-radius: 20px
+   }
